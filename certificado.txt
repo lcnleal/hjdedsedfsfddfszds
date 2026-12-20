@@ -1,6 +1,6 @@
 CERTIFICADO DO FEED — MEURI QUADROS (montado a partir das planilhas da loja)
 ============================================================================
-Montado em ............... 2026-12-03T21:36:13  (meuri_planilha.py pl5)
+Montado em ............... 2026-12-20T16:56:00  (meuri_planilha.py pl5)
 Feed ..................... https://raw.githubusercontent.com/lcnleal/hjdedsedfsfddfszds/main/meuri-google-shopping.xml
 
 PLANILHAS
@@ -47,10 +47,10 @@ shipping_label ........... "frete grátis"
 Descrição ................ montada para o Google (obra, versões, materiais, tamanhos e molduras)
 2º product_type .......... 1.455 produtos (do feed publicado); 1.264 só com a categoria principal
 Publicado com ............ --forcar (veja os avisos acima)
-md5 do feed .............. 3ad5109f64001b7f49b931c396e0306c
-sha do feed (git) ........ 09d4702d6ad51a366ce79c3288b9de32d11b0158
+md5 do feed .............. 27fe50e4b85f9d2b2b7823468470164e
+sha do feed (git) ........ efc1fff322e6d9b9f0e5cf3685a2d317cc89fde0
 
-Para conferir: no commit que trouxe este certificado, o arquivo meuri-google-shopping.xml tem sha 09d4702 e 6.438.442 bytes.
+Para conferir: no commit que trouxe este certificado, o arquivo meuri-google-shopping.xml tem sha efc1fff e 6.438.441 bytes.
 
 PROMOÇÕES
   2172-70x140  788.36 BRL → 690.00 BRL (-12.5%)  Quadro Pintura Tela Arvores e Flores Modernas Em Altos 
