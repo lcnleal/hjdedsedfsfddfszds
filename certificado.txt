@@ -1,31 +1,35 @@
 CERTIFICADO DO FEED — MEURI QUADROS (montado a partir das planilhas da loja)
 ============================================================================
-Montado em ............... 2026-12-20T16:56:00  (meuri_planilha.py pl5)
+Montado em ............... 2026-12-29T16:28:12  (meuri_planilha.py pl6)
 Feed ..................... https://raw.githubusercontent.com/lcnleal/hjdedsedfsfddfszds/main/meuri-google-shopping.xml
 
 PLANILHAS
-Produtos ................. produtos-2026-12-02-01-06-c78c53ac078f4d2.xlsx
-                           12.222.667 bytes · md5 ed9424d9246922d3ee6319d9d703beeb · modificado em 2026-12-02 11:24 · aba "Product Report"
-Lista de URLs ............ LISTAR_URL_PRODUTOS.xlsx
-                           300.803 bytes · md5 c6ae8b02863b05346dd01154b63027c4 · modificado em 2026-11-26 20:07 · aba "produtos"
+Produtos ................. produtos-2026-12-20 loja integrada.xlsx
+                           12.091.520 bytes · md5 446e54d3e6c058713d54044d7efe2615 · modificado em 2026-12-20 14:57 · aba "Product Report"
+Lista de URLs ............ LISTAR_URL_PRODUTOS (1).xlsx
+                           311.579 bytes · md5 7f0ac351392d7b44de8f3db449bfd996 · modificado em 2026-12-25 12:47 · aba "produtos"
 
 CATÁLOGO
-Linhas de produtos ....... 102.252, fora o cabeçalho
-Produtos ................. 3.821 — 2.720 ativos, 1.101 inativos
-Variações ................ 98.431 — 81.678 delas são dos produtos ativos
-Na lista de URLs ......... 3.821 produtos — 2.721 ativos
+Linhas de produtos ....... 102.253, fora o cabeçalho
+Produtos ................. 3.822 — 2.722 ativos, 1.100 inativos
+Variações ................ 98.431 — 81.683 delas são dos produtos ativos
+Na lista de URLs ......... 3.823 produtos — 2.723 ativos
 
 VERIFICAÇÕES
-  ✔ produtos-2026-12-02-01-06-c78c53ac078f4d2.xlsx: íntegro (o zip conferiu o CRC de cada parte lida) e lido até a última linha que declara ter (102.253, área A1:BA102253)
-  ✔ LISTAR_URL_PRODUTOS.xlsx: íntegro (o zip conferiu o CRC de cada parte lida) e lido até a última linha que declara ter (3.822, área A1:H3822)
+  ✔ produtos-2026-12-20 loja integrada.xlsx: íntegro (o zip conferiu o CRC de cada parte lida) e lido até a última linha que declara ter (102.254, área A1:BA102254)
+  ✔ LISTAR_URL_PRODUTOS (1).xlsx: íntegro (o zip conferiu o CRC de cada parte lida) e lido até a última linha que declara ter (3.824, área A1:H3824)
   ✔ as 18 colunas usadas estão na planilha de produtos
-  ✔ SKUs únicos: 102.252 SKUs diferentes
+  ✔ SKUs únicos: 102.253 SKUs diferentes
   ✔ toda variação pertence a um produto da planilha
-  ✔ todos os 2.721 produtos ativos da lista de URLs estão na planilha de produtos
-  – 1 ativo(s) na lista de URLs estão inativos na planilha de produtos (ficaram fora): 5373-LCGFGBL4X
-  ✔ produtos ativos na planilha: 2.720 → 2.719 itens no feed, um por produto, cada um com a variação de menor preço
+  ⚠ 1 produto(s) ATIVO(S) da lista de URLs NÃO está(ão) na planilha de produtos — fora do feed: 6338-D7HG4N5VG
+      a planilha de produtos termina no produto de id 405719963 (SKU UAZAYGMSN-CSR8TUXZE-8R8XW76DF-WZQ7H3O6F-6WJ76LDHR-EFRNAD7KC-SQFSKQ6GV-MWH9E6WHC-CJ8B0VURR-P8N74PPYQ-V7NAKAPMW-3SD6F372J-0JN5RJKMP-LR7A2TDMO-O16KWZ9NV-N6X60PI9S-WJX8NAO2B) e todos os que faltam vêm depois dele: a exportação parece ter sido cortada
+  ✔ produtos ativos na planilha: 2.722 → 2.719 itens no feed, um por produto, cada um com a variação já publicada ou, se é novo, a de menor preço
+      fora do feed, ainda não publicado (entra com --incluir-novos): 2088-antigo, UAZAYGMSN-CSR8TUXZE-8R8XW76DF-WZQ7H3O6F-6WJ76LDHR-EFRNAD7KC-SQFSKQ6GV-MWH9E6WHC-CJ8B0VURR-P8N74PPYQ-V7NAKAPMW-3SD6F372J-0JN5RJKMP-LR7A2TDMO-O16KWZ9NV-N6X60PI9S
       fora do feed, sem nenhuma variação ativa: 6003
   ✔ links: todos os 2.719 vêm da lista de URLs da loja
+  ✔ g:id: 2.719 produtos já publicados continuam com o mesmo g:id
+  ✔ todo link abre a página na variação anunciada (?variant=)
+  ✔ conferido na loja: 10 página(s) de produto mostram o preço do feed (5505-70x100-antigo R$ 680,00, 2172-70x140 R$ 690,00, 5273-60x120 R$ 680,00, 5579-60x120 R$ 680,00 … (+6))
   ✔ feed final: XML válido (parser de verdade), 2.719 itens = 2.719 produtos, g:id únicos
   ✔ todo item tem título, link, g:id, preço maior que zero e disponibilidade
 
@@ -33,24 +37,23 @@ COMPARADO AO FEED PUBLICADO
 Produtos ................. 2.719 no publicado → 2.719 no novo
 Entram ................... 0
 Saem ..................... 0
-g:id trocados ............ 0 (a variação mais barata mudou)
+g:id trocados ............ 0
 
 RESULTADO
 Produtos no feed novo .... 2.719
-Variações descartadas .... 78.960
-Tamanho final ............ 6.287 KB
+Variações descartadas .... 78.966
+Tamanho final ............ 6.364 KB
 Produtos em promoção ..... 8
 Imagens .................. 1 principal por produto + 10.428 adicionais (2.655 produtos com mais de uma foto)
 Disponibilidade .......... "in stock" em todos, como no XML da loja
 Frete .................... grátis para todo o Brasil
 shipping_label ........... "frete grátis"
-Descrição ................ montada para o Google (obra, versões, materiais, tamanhos e molduras)
+Descrição ................ montada para o Google (obra, versões, materiais, tamanhos e molduras); a dos já publicados foi mantida
 2º product_type .......... 1.455 produtos (do feed publicado); 1.264 só com a categoria principal
-Publicado com ............ --forcar (veja os avisos acima)
-md5 do feed .............. 27fe50e4b85f9d2b2b7823468470164e
-sha do feed (git) ........ efc1fff322e6d9b9f0e5cf3685a2d317cc89fde0
+md5 do feed .............. 77259beb96208165c6c97e1cfb2babbf
+sha do feed (git) ........ 648fbae65ac43dcbd49b96fb9017cef4b2c43b89
 
-Para conferir: no commit que trouxe este certificado, o arquivo meuri-google-shopping.xml tem sha efc1fff e 6.438.441 bytes.
+Para conferir: no commit que trouxe este certificado, o arquivo meuri-google-shopping.xml tem sha 648fbae e 6.517.289 bytes.
 
 PROMOÇÕES
   2172-70x140  788.36 BRL → 690.00 BRL (-12.5%)  Quadro Pintura Tela Arvores e Flores Modernas Em Altos 
