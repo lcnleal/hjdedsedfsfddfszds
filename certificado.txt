@@ -1,6 +1,6 @@
 CERTIFICADO DO FEED — MEURI QUADROS (montado a partir das planilhas da loja)
 ============================================================================
-Montado em ............... 2026-12-29T16:28:12  (meuri_planilha.py pl6)
+Montado em ............... 2026-12-29T16:40:31  (meuri_planilha.py pl7)
 Feed ..................... https://raw.githubusercontent.com/lcnleal/hjdedsedfsfddfszds/main/meuri-google-shopping.xml
 
 PLANILHAS
@@ -29,6 +29,7 @@ VERIFICAÇÕES
   ✔ links: todos os 2.719 vêm da lista de URLs da loja
   ✔ g:id: 2.719 produtos já publicados continuam com o mesmo g:id
   ✔ todo link abre a página na variação anunciada (?variant=)
+  ✔ todas as fotos vêm da Nuvemshop
   ✔ conferido na loja: 10 página(s) de produto mostram o preço do feed (5505-70x100-antigo R$ 680,00, 2172-70x140 R$ 690,00, 5273-60x120 R$ 680,00, 5579-60x120 R$ 680,00 … (+6))
   ✔ feed final: XML válido (parser de verdade), 2.719 itens = 2.719 produtos, g:id únicos
   ✔ todo item tem título, link, g:id, preço maior que zero e disponibilidade
@@ -42,18 +43,18 @@ g:id trocados ............ 0
 RESULTADO
 Produtos no feed novo .... 2.719
 Variações descartadas .... 78.966
-Tamanho final ............ 6.364 KB
+Tamanho final ............ 6.865 KB
 Produtos em promoção ..... 8
-Imagens .................. 1 principal por produto + 10.428 adicionais (2.655 produtos com mais de uma foto)
+Imagens .................. 1 principal por produto + 10.429 adicionais (2.654 produtos com mais de uma foto)
 Disponibilidade .......... "in stock" em todos, como no XML da loja
 Frete .................... grátis para todo o Brasil
 shipping_label ........... "frete grátis"
 Descrição ................ montada para o Google (obra, versões, materiais, tamanhos e molduras); a dos já publicados foi mantida
 2º product_type .......... 1.455 produtos (do feed publicado); 1.264 só com a categoria principal
-md5 do feed .............. 77259beb96208165c6c97e1cfb2babbf
-sha do feed (git) ........ 648fbae65ac43dcbd49b96fb9017cef4b2c43b89
+md5 do feed .............. 3b86b0458e1a856f57c08117d1eb0515
+sha do feed (git) ........ afe6bd04d32288d2c242311044d9c00de2d4572e
 
-Para conferir: no commit que trouxe este certificado, o arquivo meuri-google-shopping.xml tem sha 648fbae e 6.517.289 bytes.
+Para conferir: no commit que trouxe este certificado, o arquivo meuri-google-shopping.xml tem sha afe6bd0 e 7.030.332 bytes.
 
 PROMOÇÕES
   2172-70x140  788.36 BRL → 690.00 BRL (-12.5%)  Quadro Pintura Tela Arvores e Flores Modernas Em Altos 
